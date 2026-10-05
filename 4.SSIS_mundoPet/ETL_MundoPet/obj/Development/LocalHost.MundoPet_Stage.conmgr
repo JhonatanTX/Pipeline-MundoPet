@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="LocalHost.MundoPet_Stage"
+  DTS:DTSID="{83B73A7C-1CC2-4454-93AD-D505FEFE80D3}"
+  DTS:CreationName="OLEDB">
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectRetryCount="1"
+      DTS:ConnectRetryInterval="5"
+      DTS:ConnectionString="Data Source=.;Initial Catalog=MundoPet_Stage;Provider=MSOLEDBSQL.1;Integrated Security=SSPI;Application Name=SSIS-ETL_Stage_mundoPet-{83B73A7C-1CC2-4454-93AD-D505FEFE80D3}LocalHost.MundoPet_Stage;Auto Translate=False;">
+      <DTS:Password
+        DTS:Name="Password"
+        Sensitive="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAATqkrirJLqUOpLmR4XqRIjwAAAAACAAAAAAAQZgAAAAEAACAAAADl4VlnmOlLNi6BmKVyBxIjgmrqkSR6Wg8lm7EAw1XmtAAAAAAOgAAAAAIAACAAAADtSBAkKY3bvrubqiXdFEL9+Y+i46eVC6MA1emqT+LpWnAAAABpzDx7c7KZ9+2jjOCznuD981k/x5Q2RCH7FeKrxPGl5CHGVK/1G/h5bXsEOF2HG3o9pg0jSaCWFF385tafMQ+wya72VoyDgxQnT57mSPsqWkLSLoWLfkEqWZjayTEkPgjYSXE3bZEqBetbN5JcI4bOQAAAAGefh91FDtUK48ldET4rGsYijxrKC7+J5RO5DvAtlw/FeK/JcvOuhjpunOiTr14o6YstdQHAD3RDwPmzPXBXVag=</DTS:Password>
+    </DTS:ConnectionManager>
+  </DTS:ObjectData>
+</DTS:ConnectionManager>

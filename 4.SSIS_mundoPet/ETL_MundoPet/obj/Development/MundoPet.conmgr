@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="MundoPet"
+  DTS:DTSID="{0F796CA4-A4CC-43B3-A32E-B5D9273CA5D1}"
+  DTS:CreationName="OLEDB">
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectRetryCount="1"
+      DTS:ConnectRetryInterval="5"
+      DTS:ConnectionString="Data Source=.;Initial Catalog=MundoPet;Provider=MSOLEDBSQL.1;Integrated Security=SSPI;Application Name=SSIS-ETL_Stage_mundoPet-{0F796CA4-A4CC-43B3-A32E-B5D9273CA5D1}LocalHost.MundoPet;Auto Translate=False;" />
+  </DTS:ObjectData>
+</DTS:ConnectionManager>
